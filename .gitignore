@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.db
+*.docx
+app_data.json
+app_data_compact.json
+ui_data.json
+venv/
+.env
+.vscode/
